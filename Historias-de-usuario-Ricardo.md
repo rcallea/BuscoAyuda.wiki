@@ -2,8 +2,8 @@
 
 | Código                     | Nombre       | Descripción     | Responsable | 
 |----------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Registrar servicio | Registrar servicio: Como independiente quiero registrar un servicio con Nombres y apellidos, Foto, Años de experiencia, Servicio que presta (selecciona de un listado predefinido), Teléfono de contacto, Correo electrónico en Busco ayuda para ofrecer mis servicios en el portal. | @rcallea | 
-| [HU002](HU002) | Realizar login de independiente | Realizar login de independiente: Como independiente quiero hacer login en Busco ayuda para poder administrar la información de mi servicio y de mi cuenta. | @rcallea | 
+| [HU001](HU001) | Registrar servicio | Como independiente quiero registrar un servicio con Nombres y apellidos, Foto, Años de experiencia, Servicio que presta (selecciona de un listado predefinido), Teléfono de contacto, Correo electrónico en Busco ayuda para ofrecer mis servicios en el portal. | @rcallea | 
+| [HU002](HU002) | Realizar login de independiente | Como independiente quiero hacer login en Busco ayuda para poder administrar la información de mi servicio y de mi cuenta. | @rcallea | 
 | [HU003](HU003) | Ver servicio registrado | Como independiente quiero ver la información que tengo registrada en Busco Ayuda, para verificar que los datos registrados sean los correctos. | @rcallea |
 | [HU004](HU004) | Ver galería de tarjetas de servicios | Como interesado me gustaría que al ingresar pudiera ver una galería de tarjetas de los servicios ofrecidos con el nombre del servicio, ícono del tipo de servicio, foto y teléfono de cada independiente, con el propósito de saber cuáles son los servicios disponibles en Busco Ayuda. | @rcallea |
 | [HU005](HU005) | Filtrar galería | Como interesado quiero filtrar la galería de tarjetas por servicio, para poder ver únicamente las tarjetas del servicio que estoy buscando. | @rcallea |
