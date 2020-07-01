@@ -14,7 +14,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Forma         | << Comentario >> |               |
-| Completo      | << Comentario >> |               |
-| Consistente   | << Comentario >> |               |
-| Independiente | << Comentario >> |               |
+| Forma         | HU004 no dice "quiero". Se puede ir al grano |  @juanpabloreyesg               |
+| Completo      | HU006 está incompleta: El nombre está igual a la descripción. Hace falta una historia para editar datos |  @juanpabloreyesg               |
+| Consistente   | Es consistente | @juanpabloreyesg              |
+| Independiente | Es independiente | @juanpabloreyesg              |
