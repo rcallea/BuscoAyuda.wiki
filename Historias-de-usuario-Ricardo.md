@@ -8,6 +8,7 @@
 | [HU004](HU004) | Ver galería de tarjetas de servicios | Como usuario interesado quiero ver una galería de tarjetas de los servicios ofrecidos que incluya por servicio su nombre, un ícono del tipo de servicio, foto y teléfono del independiente que lo ofrece, para ver los servicios disponibles en Busco Ayuda | @rcallea |
 | [HU005](HU005) | Filtrar galería | Como interesado quiero filtrar la galería de tarjetas por servicio, para poder ver únicamente las tarjetas del servicio que estoy buscando. | @rcallea |
 | [HU006](HU006) | Ver tarjeta con datos de un independiente | Como usuario interesado quiero ver los datos detallados de un independiente, para consultar la información que registró en Busco Ayuda. | @rcallea |
+| [HU007](HU007) | Editar datos de independiente | Como independiente quiero editar la información que tengo registrada en Busco Ayuda, para actualizarla en caso de tener errores o de cambio de datos.  | @rcallea
 
 
 
