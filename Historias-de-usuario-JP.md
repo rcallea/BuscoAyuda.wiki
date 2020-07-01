@@ -15,9 +15,9 @@
 
 
 ### Revisión
-| Criterio      | Comentario       |
-|---------------|------------------|
-| Forma         | << Comentario >> |
-| Completo      | << Comentario >> |
-| Consistente   | << Comentario >> |
-| Independiente | << Comentario >> |
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Forma         | << Comentario >> |               |
+| Completo      | << Comentario >> |               |
+| Consistente   | << Comentario >> |               |
+| Independiente | << Comentario >> |               |
