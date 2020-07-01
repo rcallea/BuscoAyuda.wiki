@@ -17,7 +17,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Forma         | << Comentario >> |               |
-| Completo      | << Comentario >> |               |
-| Consistente   | << Comentario >> |               |
-| Independiente | << Comentario >> |               |
+| Forma         | Correcto         | @rcallea      |
+| Completo      | Correcto         | @rcallea      |
+| Consistente   | HU009 del login del interesado está rara porque el enunciado en ninguna parte dice que se requiere login | @rcallea |
+| Independiente | La historia HU008 no es independiente, porque está incluyendo como funcionalidades que ya habían mencionado en otras historias, como listar o elegir un servicio, también adicionaré el comentario. | @rcallea    |
